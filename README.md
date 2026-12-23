@@ -6,7 +6,7 @@ Zaznaczasz tekst w dowolnym programie na Macu, naciskasz skrót i od razu masz t
 
 Potrzebny jest macOS 15 lub nowszy.
 
-![Okno Miga](podglad.png)
+![Okno Miga](preview.png)
 
 ## Instalacja
 
