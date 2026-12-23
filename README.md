@@ -13,6 +13,14 @@ Potrzebny jest macOS 15 lub nowszy.
 1. Otwórz pobrany plik `Mig.dmg` i przeciągnij Miga do folderu Aplikacje.
 2. Otwórz Miga.
    macOS zablokuje pierwsze otwarcie, bo aplikacja nie pochodzi ze sklepu Apple. Zamknij komunikat, wejdź w **Ustawienia systemowe → Prywatność i ochrona**, przewiń na dół i kliknij **Otwórz mimo to**. Robisz to tylko raz.
+
+   **Widzisz komunikat, że Mig jest uszkodzony?** Plik jest w porządku, macOS tak reaguje na aplikacje spoza sklepu. Kliknij **Anuluj** (nie „Przenieś do Kosza”), sprawdź, czy Mig jest w folderze Aplikacje, otwórz **Terminal** i wklej:
+
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/Mig.app
+   ```
+
+   Naciśnij Enter i otwórz Miga jeszcze raz. To polecenie usuwa z Miga znacznik „pobrane z internetu”, niczego innego nie zmienia.
 3. Mig poprosi o włączenie go w **Dostępności**. Bez tej zgody nie przeczyta zaznaczonego tekstu ani nie wklei wyniku.
 
 ## Skróty
